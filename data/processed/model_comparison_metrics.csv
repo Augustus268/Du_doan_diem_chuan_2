@@ -1,0 +1,12 @@
+﻿Model,Uses_Quota,CV_MAE,CV_RMSE,Test_Year,Test_MAE,Test_MAE_48_Established,Test_RMSE,Test_R2,Test_MAPE_pct,Test_Acc_0.5_pct,Test_Acc_1.0_pct,Test_Acc_1.5_pct
+Huber_Quota_Residual,Có Chỉ tiêu,1.7023,2.5031,2026,1.3021,1.2429,1.7122,0.6273,6.66,30.19,54.72,62.26
+Optimal_Quota_Ensemble,Có Chỉ tiêu,1.6438,2.4983,2026,1.389,1.3679,1.7596,0.6064,7.2,24.53,49.06,58.49
+RF_Quota_Residual,Có Chỉ tiêu,1.7793,2.565,2026,1.4334,1.4085,1.8891,0.5464,7.39,32.08,49.06,58.49
+Baseline_Quota_Anchor,Có Chỉ tiêu,1.6484,2.5193,2026,1.4491,1.4343,1.8052,0.5858,7.51,22.64,43.4,62.26
+GBR_Huber_Quota_Residual,Có Chỉ tiêu,1.8486,2.6128,2026,1.4684,1.4527,1.9095,0.5365,7.58,26.42,45.28,58.49
+ElasticNet_Quota_Residual,Có Chỉ tiêu,1.725,2.4064,2026,1.512,1.3933,2.0082,0.4874,7.64,30.19,45.28,56.6
+Ridge_Quota_Residual,Có Chỉ tiêu,1.7438,2.4933,2026,1.6352,1.561,2.1258,0.4256,8.33,22.64,39.62,60.38
+NoQuota_Blend_Ensemble,Không Chỉ tiêu,1.6135,2.3969,2026,1.677,1.4339,2.2434,0.3602,8.51,24.53,47.17,56.6
+Baseline_EquiPercentile,Không Chỉ tiêu,1.5769,2.4167,2026,1.783,1.5562,2.4114,0.2608,9.16,33.96,49.06,54.72
+Baseline_NoQuota_Anchor,Không Chỉ tiêu,1.5833,2.3895,2026,1.8034,1.5646,2.3433,0.302,9.13,20.75,41.51,56.6
+Baseline_Naive_Lag1,Không Chỉ tiêu,1.6985,2.4952,2026,1.866,1.6406,2.4104,0.2615,9.41,30.19,45.28,54.72

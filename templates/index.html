@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hệ thống Dự báo Điểm chuẩn & Tư vấn Xét tuyển HUMG 2026 ({{ total_majors }} Ngành)</title>
+  <style>
+    :root {
+      --primary: #1b4965;
+      --primary-light: #2c6e91;
+      --accent: #e11d48;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --safe: #0d9488;
+      --good: #2563eb;
+      --consider: #d97706;
+      --risky: #dc2626;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2c3f 0%, #1b4965 60%, #2c6e91 100%);
+      color: #fff;
+      padding: 28px 24px;
+      box-shadow: 0 4px 16px rgba(15, 44, 63, 0.18);
+    }
+    .container { max-width: 1300px; margin: 0 auto; }
+    header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; }
+    header p { color: #cbd5e1; font-size: 0.94rem; }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .kpi-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+    .kpi-box .lbl { font-size: 0.76rem; text-transform: uppercase; color: #bae6fd; letter-spacing: 0.04em; }
+    .kpi-box .val { font-size: 1.18rem; font-weight: 700; margin-top: 3px; }
+    .kpi-box .sub { font-size: 0.78rem; color: #e2e8f0; margin-top: 2px; }
+    main { padding: 24px; }
+    .grid-layout {
+      display: grid;
+      grid-template-columns: 375px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    @media (max-width: 980px) { .grid-layout { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 {
+      font-size: 1.08rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    .subj-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .field label {
+      display: block;
+      font-size: 0.81rem;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .field input:focus, .field select:focus {
+      outline: none;
+      border-color: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(44, 110, 145, 0.15);
+    }
+    .btn-row { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.15s ease;
+    }
+    .btn-primary { background: var(--primary); color: #fff; flex: 1; }
+    .btn-primary:hover { background: var(--primary-light); }
+    .btn-preset { background: #e2e8f0; color: #1e293b; font-size: 0.78rem; padding: 7px 10px; }
+    .btn-preset:hover { background: #cbd5e1; }
+    .combo-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 10px;
+      padding: 8px 13px;
+    }
+    .chip strong { color: var(--primary); font-size: 0.96rem; }
+    .chip span { display: block; font-size: 0.75rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th {
+      background: #f8fafc;
+      color: #334155;
+      text-align: left;
+      padding: 10px 9px;
+      border-bottom: 2px solid var(--border);
+      font-weight: 700;
+    }
+    td { padding: 9px 9px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+    tr:hover td { background: #f8fafc; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .badge.safe { background: var(--safe); }
+    .badge.good { background: var(--good); }
+    .badge.consider { background: var(--consider); }
+    .badge.risky { background: var(--risky); }
+    .tag-talent {
+      display: inline-block;
+      background: #ffe4e6;
+      color: #be123c;
+      border: 1px solid #fda4af;
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      margin-left: 4px;
+    }
+    .note {
+      margin-top: 12px;
+      font-size: 0.79rem;
+      color: var(--muted);
+      background: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border-left: 3px solid var(--primary-light);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>HỆ THỐNG DỰ BÁO ĐIỂM CHUẨN &amp; TƯ VẤN XÉT TUYỂN ĐẠI HỌC MỎ - ĐỊA CHẤT (HUMG) 2026</h1>
+      <p>Mô hình Cung – Cầu (Phổ điểm 40 tổ hợp THPTQG 6,33 triệu thí sinh × Chỉ tiêu tuyển sinh) trên toàn bộ {{ total_majors }} ngành/chương trình HUMG</p>
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="lbl">Mô hình Dự báo Đang dùng</div>
+          <div class="val">{{ model_display_name }}</div>
+          <div class="sub">CV MAE (2023–2025): {{ cv_mae }} điểm</div>
+        </div>
+        <div class="kpi-box">
+          <div class="lbl">Sai số Test MAE (2026 – {{ total_majors }} ngành)</div>
+          <div class="val">{{ test_mae }} điểm (R² = {{ test_r2 }})</div>
+          <div class="sub">48 ngành Đại trà lịch sử: MAE {{ test_mae_48 }}đ</div>
+        </div>
+        <div class="kpi-box">
+          <div class="lbl">Ngành dự báo sai số ≤ ±1.0đ</div>
+          <div class="val">{{ within_10_count }}/{{ total_majors }} ngành ({{ acc_10 }}%)</div>
+          <div class="sub">48 Đại trà + 5 Kỹ sư Tài năng STEM</div>
+        </div>
+        <div class="kpi-box">
+          <div class="lbl">Quy mô Tuyển sinh &amp; Nguồn cung 2026</div>
+          <div class="val">{{ total_quota_2026 }} chỉ tiêu HUMG</div>
+          <div class="sub">Nguồn cung Miền Bắc: 592.301 thí sinh</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid-layout">
+      <!-- Cột nhập điểm thí sinh & chọn mô hình -->
+      <section class="card">
+        <h2>1. Cấu hình Mô hình &amp; Nhập điểm THPTQG 2026</h2>
+        <form method="POST" action="/">
+          <div class="field" style="margin-bottom: 12px;">
+            <label for="model_choice">Chọn Mô hình Dự báo Điểm chuẩn 2026</label>
+            <select id="model_choice" name="model_choice">
+              {% for m_key, m_label in model_options %}
+              <option value="{{ m_key }}" {% if model_choice == m_key %}selected{% endif %}>{{ m_label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="subj-grid">
+            {% for code, label in subject_fields %}
+            <div class="field">
+              <label for="s_{{ code }}">{{ label }} ({{ code }})</label>
+              <input
+                type="number"
+                step="0.05"
+                min="0"
+                max="10"
+                id="s_{{ code }}"
+                name="{{ code }}"
+                placeholder="Không thi"
+                value="{{ form_values.get(code, '') }}"
+              />
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="field" style="margin-top: 12px;">
+            <label for="priority_bonus">Điểm ưu tiên Khu vực + Đối tượng gốc (thang 30)</label>
+            <select id="priority_bonus" name="priority_bonus">
+              {% for val, text in bonus_options %}
+              <option value="{{ val }}" {% if priority_bonus == val %}selected{% endif %}>{{ text }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="field" style="margin-top: 10px;">
+            <label for="group_filter">Lọc theo Nhóm lĩnh vực đào tạo tại HUMG</label>
+            <select id="group_filter" name="group_filter">
+              <option value="ALL">Tất cả {{ groups|length }} nhóm ngành ({{ total_majors }} ngành/CT)</option>
+              {% for g in groups %}
+              <option value="{{ g }}" {% if group_filter == g %}selected{% endif %}>{{ g }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn-primary">Phân tích Tổ hợp &amp; Dự báo Trúng tuyển</button>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-preset" onclick="fillPreset({TOAN:8.25, VA:7.5, LI:8.0, TI:8.5})">Mẫu GDPT 2018 (C01/X02/X06)</button>
+            <button type="button" class="btn-preset" onclick="fillPreset({TOAN:8.4, VA:7.5, LI:8.25, NN:8.0})">Mẫu Khối A01/D01 Khá Giỏi</button>
+            <button type="button" class="btn-preset" onclick="fillPreset({TOAN:6.2, VA:6.5, DI:6.5, KTPL:6.8})">Mẫu Khối C04/X01 Địa khoa</button>
+          </div>
+        </form>
+        <div class="note">
+          <strong>Điều 7 Quy chế Bộ GD&amp;ĐT:</strong> Nếu tổng điểm thô 3 môn đạt từ <code>22.50</code> trở lên, điểm ưu tiên tự động giảm tuyến tính theo công thức: <code>[(30 - Tổng điểm) / 7.5] × Mức ưu tiên gốc</code>.
+        </div>
+      </section>
+
+      <!-- Cột kết quả tư vấn & bảng dự báo 53 ngành 2026 -->
+      <section class="card">
+        <h2>2. Kết quả Tính Tổ hợp &amp; Khuyến nghị Nguyện vọng ({{ model_display_name }})</h2>
+
+        {% if combos %}
+        <div class="combo-chips">
+          {% for cname, info in combos.items() %}
+          <div class="chip">
+            <strong>{{ cname }}: {{ "%.2f"|format(info.admission_score) }} đ</strong>
+            <span>Thô: {{ "%.2f"|format(info.raw_score) }} | ƯT quy đổi: +{{ "%.2f"|format(info.effective_bonus) }}</span>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <p style="color: var(--muted); margin-bottom: 14px;">
+          Hãy nhập ít nhất 3 môn tạo thành tổ hợp xét tuyển hợp lệ (mỗi môn &gt; 1.0 điểm) ở cột bên trái để xem đánh giá cá nhân hóa. Dưới đây là bảng dự báo điểm chuẩn năm 2026 cho toàn bộ {{ total_majors }} ngành/chương trình của HUMG.
+        </p>
+        {% endif %}
+
+        {% if recommendations %}
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã NB</th>
+                <th>Tên ngành / Chương trình</th>
+                <th>Chỉ tiêu</th>
+                <th>Tổ hợp tối ưu</th>
+                <th>Điểm XT</th>
+                <th>Điểm 2025</th>
+                <th>Dự báo 2026</th>
+                <th>Thực tế 2026</th>
+                <th>Biên độ</th>
+                <th>Khuyến nghị</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for r in recommendations %}
+              <tr>
+                <td><strong>{{ r.internal_code }}</strong></td>
+                <td>
+                  {{ r.name }}
+                  {% if r.program_type == 'talent' %}<span class="tag-talent">Tài năng STEM</span>{% endif %}
+                  <br/><small style="color:var(--muted);">{{ r.group }} | TC 90%: {{ r.ci90_range }}</small>
+                </td>
+                <td><strong>{{ r.chi_tieu }}</strong></td>
+                <td><strong>{{ r.best_combo }}</strong><br/><small style="color:var(--muted);">{{ r.accepted_combos }}</small></td>
+                <td><strong>{{ "%.2f"|format(r.student_score) }}</strong></td>
+                <td>{{ "%.2f"|format(r.score_2025) }}</td>
+                <td><strong style="color:var(--primary);">{{ "%.2f"|format(r.pred_2026) }}</strong></td>
+                <td>{{ "%.2f"|format(r.actual_2026) }}</td>
+                <td style="font-weight:700; color: {% if r.margin >= 0 %}#0d9488{% else %}#dc2626{% endif %};">
+                  {% if r.margin >= 0 %}+{% endif %}{{ "%.2f"|format(r.margin) }}
+                </td>
+                <td><span class="badge {{ r.badge }}">{{ r.tier }} ({{ r.prob_pct }}%)</span></td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% else %}
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã NB</th>
+                <th>Tên ngành / Chương trình</th>
+                <th>Chỉ tiêu</th>
+                <th>Tổ hợp xét tuyển</th>
+                <th>Điểm 2025</th>
+                <th>Dự báo 2026</th>
+                <th>Thực tế 2026</th>
+                <th>Khoảng TC 90%</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in all_forecasts %}
+              <tr>
+                <td><strong>{{ row.internal_code }}</strong></td>
+                <td>
+                  {{ row.name }}
+                  {% if row.program_type == 'talent' %}<span class="tag-talent">Tài năng STEM</span>{% endif %}
+                  <br/><small style="color:var(--muted);">{{ row.group }}</small>
+                </td>
+                <td><strong>{{ row.chi_tieu|int }}</strong></td>
+                <td><small>{{ row.combos_str }}</small></td>
+                <td>{{ "%.2f"|format(row.lag1_score) }}</td>
+                <td><strong style="color:var(--primary);">{{ "%.2f"|format(row.active_pred_2026) }}</strong></td>
+                <td>{{ "%.2f"|format(row.actual_2026_score) }}</td>
+                <td>{{ "%.2f"|format(row.ci90_low) }} – {{ "%.2f"|format(row.ci90_high) }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% endif %}
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function fillPreset(scores) {
+      const inputs = document.querySelectorAll('.subj-grid input');
+      inputs.forEach(inp => { inp.value = ''; });
+      for (const [k, v] of Object.entries(scores)) {
+        const el = document.getElementById('s_' + k);
+        if (el) el.value = v;
+      }
+    }
+  </script>
+</body>
+</html>

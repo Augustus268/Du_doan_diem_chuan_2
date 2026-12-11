@@ -1,0 +1,561 @@
+﻿b_id,year,uni,major_moet,internal_code,name,group,combo,score,prev_score,diff,is_floor
+201,2021,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A00,22.5,,,0
+202,2022,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A00,25.55,22.5,3.05,0
+203,2023,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A00,23.8,25.55,-1.75,0
+204,2024,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A00,24.5,23.8,0.7,0
+205,2025,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A00,24.7,24.5,0.2,0
+206,2021,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A01,22.5,,,0
+207,2022,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A01,25.55,22.5,3.05,0
+208,2023,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A01,23.8,25.55,-1.75,0
+209,2024,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A01,24.5,23.8,0.7,0
+210,2025,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,A01,24.7,24.5,0.2,0
+211,2021,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D01,22.5,,,0
+212,2022,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D01,25.55,22.5,3.05,0
+213,2023,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D01,23.8,25.55,-1.75,0
+214,2024,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D01,24.5,23.8,0.7,0
+215,2025,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D01,24.7,24.5,0.2,0
+216,2021,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D07,22.5,,,0
+217,2022,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D07,25.55,22.5,3.05,0
+218,2023,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D07,23.8,25.55,-1.75,0
+219,2024,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D07,24.5,23.8,0.7,0
+220,2025,MDA,7340101,MDA118,Quản trị kinh doanh,Kinh tế & Quản lý,D07,24.7,24.5,0.2,0
+161,2021,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A00,22,,,0
+162,2022,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A00,25.25,22,3.25,0
+163,2023,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A00,24.2,25.25,-1.05,0
+164,2024,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A00,24.9,24.2,0.7,0
+165,2025,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A00,25.15,24.9,0.25,0
+166,2021,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A01,22,,,0
+167,2022,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A01,25.25,22,3.25,0
+168,2023,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A01,24.2,25.25,-1.05,0
+169,2024,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A01,24.9,24.2,0.7,0
+170,2025,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,A01,25.15,24.9,0.25,0
+171,2021,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D01,22,,,0
+172,2022,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D01,25.25,22,3.25,0
+173,2023,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D01,24.2,25.25,-1.05,0
+174,2024,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D01,24.9,24.2,0.7,0
+175,2025,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D01,25.15,24.9,0.25,0
+176,2021,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D07,22,,,0
+177,2022,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D07,25.25,22,3.25,0
+178,2023,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D07,24.2,25.25,-1.05,0
+179,2024,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D07,24.9,24.2,0.7,0
+180,2025,MDA,7340122,MDA126,Thương mại điện tử,Kinh tế & Quản lý,D07,25.15,24.9,0.25,0
+241,2021,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A00,21.75,,,0
+242,2022,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A00,24.75,21.75,3,0
+243,2023,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A00,23.2,24.75,-1.55,0
+244,2024,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A00,24.1,23.2,0.9,0
+245,2025,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A00,24.35,24.1,0.25,0
+246,2021,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A01,21.75,,,0
+247,2022,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A01,24.75,21.75,3,0
+248,2023,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A01,23.2,24.75,-1.55,0
+249,2024,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A01,24.1,23.2,0.9,0
+250,2025,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,A01,24.35,24.1,0.25,0
+251,2021,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D01,21.75,,,0
+252,2022,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D01,24.75,21.75,3,0
+253,2023,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D01,23.2,24.75,-1.55,0
+254,2024,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D01,24.1,23.2,0.9,0
+255,2025,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D01,24.35,24.1,0.25,0
+256,2021,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D07,21.75,,,0
+257,2022,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D07,24.75,21.75,3,0
+258,2023,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D07,23.2,24.75,-1.55,0
+259,2024,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D07,24.1,23.2,0.9,0
+260,2025,MDA,7340201,MDA120,Tài chính - Ngân hàng,Kinh tế & Quản lý,D07,24.35,24.1,0.25,0
+221,2021,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A00,22.5,,,0
+222,2022,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A00,25.35,22.5,2.85,0
+223,2023,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A00,23.5,25.35,-1.85,0
+224,2024,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A00,24.3,23.5,0.8,0
+225,2025,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A00,24.5,24.3,0.2,0
+226,2021,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A01,22.5,,,0
+227,2022,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A01,25.35,22.5,2.85,0
+228,2023,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A01,23.5,25.35,-1.85,0
+229,2024,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A01,24.3,23.5,0.8,0
+230,2025,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,A01,24.5,24.3,0.2,0
+231,2021,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D01,22.5,,,0
+232,2022,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D01,25.35,22.5,2.85,0
+233,2023,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D01,23.5,25.35,-1.85,0
+234,2024,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D01,24.3,23.5,0.8,0
+235,2025,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D01,24.5,24.3,0.2,0
+236,2021,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D07,22.5,,,0
+237,2022,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D07,25.35,22.5,2.85,0
+238,2023,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D07,23.5,25.35,-1.85,0
+239,2024,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D07,24.3,23.5,0.8,0
+240,2025,MDA,7340301,MDA119,Kế toán,Kinh tế & Quản lý,D07,24.5,24.3,0.2,0
+521,2021,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A00,15,,,1
+522,2022,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A00,15,15,0,1
+523,2023,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A00,15,15,0,1
+524,2024,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A00,15.5,15,0.5,1
+525,2025,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A00,15.5,15.5,0,1
+526,2021,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A01,15,,,1
+527,2022,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A01,15,15,0,1
+528,2023,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A01,15,15,0,1
+529,2024,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A01,15.5,15,0.5,1
+530,2025,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,A01,15.5,15.5,0,1
+531,2021,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,B00,15,,,1
+532,2022,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,B00,15,15,0,1
+533,2023,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,B00,15,15,0,1
+534,2024,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,B00,15.5,15,0.5,1
+535,2025,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,B00,15.5,15.5,0,1
+536,2021,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,D07,15,,,1
+537,2022,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,D07,15,15,0,1
+538,2023,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,D07,15,15,0,1
+539,2024,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,D07,15.5,15,0.5,1
+540,2025,MDA,7440201,MDA121,Địa chất học,Dầu khí & Địa chất,D07,15.5,15.5,0,1
+541,2021,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A00,15,,,1
+542,2022,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A00,15,15,0,1
+543,2023,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A00,15,15,0,1
+544,2024,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A00,15.5,15,0.5,1
+545,2025,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A00,15.5,15.5,0,1
+546,2021,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A01,15,,,1
+547,2022,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A01,15,15,0,1
+548,2023,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A01,15,15,0,1
+549,2024,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A01,15.5,15,0.5,1
+550,2025,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,A01,15.5,15.5,0,1
+551,2021,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,B00,15,,,1
+552,2022,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,B00,15,15,0,1
+553,2023,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,B00,15,15,0,1
+554,2024,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,B00,15.5,15,0.5,1
+555,2025,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,B00,15.5,15.5,0,1
+556,2021,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,D01,15,,,1
+557,2022,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,D01,15,15,0,1
+558,2023,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,D01,15,15,0,1
+559,2024,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,D01,15.5,15,0.5,1
+560,2025,MDA,7440217,MDA123,Khí tượng và khí hậu học,Môi trường & Đất đai,D01,15.5,15.5,0,1
+21,2021,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A00,22,,,0
+22,2022,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A00,24,22,2,0
+23,2023,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A00,23.75,24,-0.25,0
+24,2024,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A00,24.5,23.75,0.75,0
+25,2025,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A00,24.85,24.5,0.35,0
+26,2021,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A01,22,,,0
+27,2022,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A01,24,22,2,0
+28,2023,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A01,23.75,24,-0.25,0
+29,2024,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A01,24.5,23.75,0.75,0
+30,2025,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,A01,24.85,24.5,0.35,0
+31,2021,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D01,22,,,0
+32,2022,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D01,24,22,2,0
+33,2023,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D01,23.75,24,-0.25,0
+34,2024,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D01,24.5,23.75,0.75,0
+35,2025,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D01,24.85,24.5,0.35,0
+36,2021,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D07,22,,,0
+37,2022,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D07,24,22,2,0
+38,2023,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D07,23.75,24,-0.25,0
+39,2024,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D07,24.5,23.75,0.75,0
+40,2025,MDA,7460108,MDA124,Khoa học dữ liệu,Máy tính & CNTT,D07,24.85,24.5,0.35,0
+41,2021,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A00,22.75,,,0
+42,2022,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A00,24.5,22.75,1.75,0
+43,2023,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A00,24,24.5,-0.5,0
+44,2024,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A00,24.8,24,0.8,0
+45,2025,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A00,25.1,24.8,0.3,0
+46,2021,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A01,22.75,,,0
+47,2022,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A01,24.5,22.75,1.75,0
+48,2023,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A01,24,24.5,-0.5,0
+49,2024,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A01,24.8,24,0.8,0
+50,2025,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,A01,25.1,24.8,0.3,0
+56,2021,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,C01,22.75,,,0
+57,2022,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,C01,24.5,22.75,1.75,0
+58,2023,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,C01,24,24.5,-0.5,0
+59,2024,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,C01,24.8,24,0.8,0
+60,2025,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,C01,25.1,24.8,0.3,0
+51,2021,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,D01,22.75,,,0
+52,2022,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,D01,24.5,22.75,1.75,0
+53,2023,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,D01,24,24.5,-0.5,0
+54,2024,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,D01,24.8,24,0.8,0
+55,2025,MDA,7480101,MDA103,Khoa học máy tính,Máy tính & CNTT,D01,25.1,24.8,0.3,0
+1,2021,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A00,23.25,,,0
+2,2022,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A00,25,23.25,1.75,0
+3,2023,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A00,24.5,25,-0.5,0
+4,2024,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A00,25.2,24.5,0.7,0
+5,2025,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A00,25.4,25.2,0.2,0
+6,2021,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A01,23.25,,,0
+7,2022,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A01,25,23.25,1.75,0
+8,2023,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A01,24.5,25,-0.5,0
+9,2024,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A01,25.2,24.5,0.7,0
+10,2025,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,A01,25.4,25.2,0.2,0
+16,2021,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,C01,23.25,,,0
+17,2022,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,C01,25,23.25,1.75,0
+18,2023,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,C01,24.5,25,-0.5,0
+19,2024,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,C01,25.2,24.5,0.7,0
+20,2025,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,C01,25.4,25.2,0.2,0
+11,2021,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,D01,23.25,,,0
+12,2022,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,D01,25,23.25,1.75,0
+13,2023,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,D01,24.5,25,-0.5,0
+14,2024,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,D01,25.2,24.5,0.7,0
+15,2025,MDA,7480201,MDA101,Công nghệ thông tin,Máy tính & CNTT,D01,25.4,25.2,0.2,0
+421,2021,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A00,17,,,0
+422,2022,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A00,19,17,2,0
+423,2023,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A00,18,19,-1,0
+424,2024,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A00,19,18,1,0
+425,2025,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A00,19.5,19,0.5,0
+436,2021,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A01,17,,,0
+437,2022,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A01,19,17,2,0
+438,2023,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A01,18,19,-1,0
+439,2024,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A01,19,18,1,0
+440,2025,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,A01,19.5,19,0.5,0
+426,2021,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,B00,17,,,0
+427,2022,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,B00,19,17,2,0
+428,2023,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,B00,18,19,-1,0
+429,2024,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,B00,19,18,1,0
+430,2025,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,B00,19.5,19,0.5,0
+431,2021,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,D07,17,,,0
+432,2022,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,D07,19,17,2,0
+433,2023,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,D07,18,19,-1,0
+434,2024,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,D07,19,18,1,0
+435,2025,MDA,7510401,MDA127,Công nghệ kỹ thuật hóa học,Hóa học & Vật liệu,D07,19.5,19,0.5,0
+181,2021,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A00,22.5,,,0
+182,2022,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A00,24.8,22.5,2.3,0
+183,2023,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A00,24.3,24.8,-0.5,0
+184,2024,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A00,25.1,24.3,0.8,0
+185,2025,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A00,25.35,25.1,0.25,0
+186,2021,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A01,22.5,,,0
+187,2022,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A01,24.8,22.5,2.3,0
+188,2023,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A01,24.3,24.8,-0.5,0
+189,2024,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A01,25.1,24.3,0.8,0
+190,2025,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,A01,25.35,25.1,0.25,0
+191,2021,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D01,22.5,,,0
+192,2022,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D01,24.8,22.5,2.3,0
+193,2023,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D01,24.3,24.8,-0.5,0
+194,2024,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D01,25.1,24.3,0.8,0
+195,2025,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D01,25.35,25.1,0.25,0
+196,2021,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D07,22.5,,,0
+197,2022,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D07,24.8,22.5,2.3,0
+198,2023,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D07,24.3,24.8,-0.5,0
+199,2024,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D07,25.1,24.3,0.8,0
+200,2025,MDA,7510605,MDA128,Logistics và Quản lý chuỗi cung ứng,Kinh tế & Quản lý,D07,25.35,25.1,0.25,0
+121,2021,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A00,18,,,0
+122,2022,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A00,20.5,18,2.5,0
+123,2023,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A00,20,20.5,-0.5,0
+124,2024,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A00,21.2,20,1.2,0
+125,2025,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A00,21.75,21.2,0.55,0
+126,2021,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A01,18,,,0
+127,2022,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A01,20.5,18,2.5,0
+128,2023,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A01,20,20.5,-0.5,0
+129,2024,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A01,21.2,20,1.2,0
+130,2025,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,A01,21.75,21.2,0.55,0
+131,2021,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,C01,18,,,0
+132,2022,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,C01,20.5,18,2.5,0
+133,2023,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,C01,20,20.5,-0.5,0
+134,2024,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,C01,21.2,20,1.2,0
+135,2025,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,C01,21.75,21.2,0.55,0
+136,2021,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,D01,18,,,0
+137,2022,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,D01,20.5,18,2.5,0
+138,2023,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,D01,20,20.5,-0.5,0
+139,2024,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,D01,21.2,20,1.2,0
+140,2025,MDA,7520103,MDA104,Kỹ thuật cơ khí,Kỹ thuật Điện & Cơ,D01,21.75,21.2,0.55,0
+81,2021,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A00,21,,,0
+82,2022,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A00,24.2,21,3.2,0
+83,2023,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A00,23,24.2,-1.2,0
+84,2024,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A00,23.8,23,0.8,0
+85,2025,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A00,24.2,23.8,0.4,0
+86,2021,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A01,21,,,0
+87,2022,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A01,24.2,21,3.2,0
+88,2023,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A01,23,24.2,-1.2,0
+89,2024,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A01,23.8,23,0.8,0
+90,2025,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,A01,24.2,23.8,0.4,0
+91,2021,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,C01,21,,,0
+92,2022,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,C01,24.2,21,3.2,0
+93,2023,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,C01,23,24.2,-1.2,0
+94,2024,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,C01,23.8,23,0.8,0
+95,2025,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,C01,24.2,23.8,0.4,0
+96,2021,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,D01,21,,,0
+97,2022,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,D01,24.2,21,3.2,0
+98,2023,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,D01,23,24.2,-1.2,0
+99,2024,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,D01,23.8,23,0.8,0
+100,2025,MDA,7520114,MDA105,Kỹ thuật cơ điện tử,Kỹ thuật Điện & Cơ,D01,24.2,23.8,0.4,0
+101,2021,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A00,21.5,,,0
+102,2022,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A00,24,21.5,2.5,0
+103,2023,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A00,23.25,24,-0.75,0
+104,2024,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A00,24,23.25,0.75,0
+105,2025,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A00,24.4,24,0.4,0
+106,2021,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A01,21.5,,,0
+107,2022,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A01,24,21.5,2.5,0
+108,2023,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A01,23.25,24,-0.75,0
+109,2024,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A01,24,23.25,0.75,0
+110,2025,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,A01,24.4,24,0.4,0
+111,2021,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,C01,21.5,,,0
+112,2022,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,C01,24,21.5,2.5,0
+113,2023,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,C01,23.25,24,-0.75,0
+114,2024,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,C01,24,23.25,0.75,0
+115,2025,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,C01,24.4,24,0.4,0
+116,2021,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,D01,21.5,,,0
+117,2022,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,D01,24,21.5,2.5,0
+118,2023,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,D01,23.25,24,-0.75,0
+119,2024,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,D01,24,23.25,0.75,0
+120,2025,MDA,7520130,MDA122,Kỹ thuật ô tô,Kỹ thuật Điện & Cơ,D01,24.4,24,0.4,0
+141,2021,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A00,18.5,,,0
+142,2022,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A00,21,18.5,2.5,0
+143,2023,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A00,20.5,21,-0.5,0
+144,2024,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A00,21.6,20.5,1.1,0
+145,2025,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A00,22.1,21.6,0.5,0
+146,2021,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A01,18.5,,,0
+147,2022,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A01,21,18.5,2.5,0
+148,2023,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A01,20.5,21,-0.5,0
+149,2024,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A01,21.6,20.5,1.1,0
+150,2025,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,A01,22.1,21.6,0.5,0
+151,2021,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,C01,18.5,,,0
+152,2022,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,C01,21,18.5,2.5,0
+153,2023,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,C01,20.5,21,-0.5,0
+154,2024,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,C01,21.6,20.5,1.1,0
+155,2025,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,C01,22.1,21.6,0.5,0
+156,2021,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,D01,18.5,,,0
+157,2022,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,D01,21,18.5,2.5,0
+158,2023,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,D01,20.5,21,-0.5,0
+159,2024,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,D01,21.6,20.5,1.1,0
+160,2025,MDA,7520201,MDA106,Kỹ thuật điện,Kỹ thuật Điện & Cơ,D01,22.1,21.6,0.5,0
+61,2021,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A00,21.25,,,0
+62,2022,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A00,24.5,21.25,3.25,0
+63,2023,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A00,23.5,24.5,-1,0
+64,2024,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A00,24.25,23.5,0.75,0
+65,2025,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A00,24.6,24.25,0.35,0
+66,2021,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A01,21.25,,,0
+67,2022,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A01,24.5,21.25,3.25,0
+68,2023,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A01,23.5,24.5,-1,0
+69,2024,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A01,24.25,23.5,0.75,0
+70,2025,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,A01,24.6,24.25,0.35,0
+71,2021,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,C01,21.25,,,0
+72,2022,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,C01,24.5,21.25,3.25,0
+73,2023,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,C01,23.5,24.5,-1,0
+74,2024,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,C01,24.25,23.5,0.75,0
+75,2025,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,C01,24.6,24.25,0.35,0
+76,2021,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,D01,21.25,,,0
+77,2022,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,D01,24.5,21.25,3.25,0
+78,2023,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,D01,23.5,24.5,-1,0
+79,2024,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,D01,24.25,23.5,0.75,0
+80,2025,MDA,7520216,MDA107,Kỹ thuật điều khiển và tự động hóa,Kỹ thuật Điện & Cơ,D01,24.6,24.25,0.35,0
+401,2021,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A00,17.5,,,0
+402,2022,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A00,19.5,17.5,2,0
+403,2023,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A00,18.5,19.5,-1,0
+404,2024,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A00,19.5,18.5,1,0
+405,2025,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A00,20,19.5,0.5,0
+416,2021,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A01,17.5,,,0
+417,2022,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A01,19.5,17.5,2,0
+418,2023,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A01,18.5,19.5,-1,0
+419,2024,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A01,19.5,18.5,1,0
+420,2025,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,A01,20,19.5,0.5,0
+406,2021,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,B00,17.5,,,0
+407,2022,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,B00,19.5,17.5,2,0
+408,2023,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,B00,18.5,19.5,-1,0
+409,2024,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,B00,19.5,18.5,1,0
+410,2025,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,B00,20,19.5,0.5,0
+411,2021,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,D07,17.5,,,0
+412,2022,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,D07,19.5,17.5,2,0
+413,2023,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,D07,18.5,19.5,-1,0
+414,2024,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,D07,19.5,18.5,1,0
+415,2025,MDA,7520301,MDA113,Kỹ thuật hóa học,Hóa học & Vật liệu,D07,20,19.5,0.5,0
+441,2021,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,A00,15,,,1
+442,2022,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,A00,15.5,15,0.5,1
+443,2023,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,A00,15.5,15.5,0,1
+444,2024,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,A00,16,15.5,0.5,1
+445,2025,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,A00,16.25,16,0.25,0
+446,2021,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,B00,15,,,1
+447,2022,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,B00,15.5,15,0.5,1
+448,2023,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,B00,15.5,15.5,0,1
+449,2024,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,B00,16,15.5,0.5,1
+450,2025,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,B00,16.25,16,0.25,0
+451,2021,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D01,15,,,1
+452,2022,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D01,15.5,15,0.5,1
+453,2023,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D01,15.5,15.5,0,1
+454,2024,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D01,16,15.5,0.5,1
+455,2025,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D01,16.25,16,0.25,0
+456,2021,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D07,15,,,1
+457,2022,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D07,15.5,15,0.5,1
+458,2023,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D07,15.5,15.5,0,1
+459,2024,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D07,16,15.5,0.5,1
+460,2025,MDA,7520320,MDA114,Kỹ thuật môi trường,Môi trường & Đất đai,D07,16.25,16,0.25,0
+501,2021,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A00,15,,,1
+502,2022,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A00,15.5,15,0.5,1
+503,2023,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A00,15.5,15.5,0,1
+504,2024,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A00,16,15.5,0.5,1
+505,2025,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A00,16,16,0,1
+506,2021,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A01,15,,,1
+507,2022,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A01,15.5,15,0.5,1
+508,2023,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A01,15.5,15.5,0,1
+509,2024,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A01,16,15.5,0.5,1
+510,2025,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,A01,16,16,0,1
+516,2021,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,C04,15,,,1
+517,2022,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,C04,15.5,15,0.5,1
+518,2023,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,C04,15.5,15.5,0,1
+519,2024,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,C04,16,15.5,0.5,1
+520,2025,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,C04,16,16,0,1
+511,2021,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,D01,15,,,1
+512,2022,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,D01,15.5,15,0.5,1
+513,2023,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,D01,15.5,15.5,0,1
+514,2024,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,D01,16,15.5,0.5,1
+515,2025,MDA,7520501,MDA109,Kỹ thuật địa chất,Dầu khí & Địa chất,D01,16,16,0,1
+381,2021,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A00,15,,,1
+382,2022,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A00,15.5,15,0.5,1
+383,2023,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A00,15,15.5,-0.5,1
+384,2024,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A00,16,15,1,1
+385,2025,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A00,16,16,0,1
+386,2021,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A01,15,,,1
+387,2022,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A01,15.5,15,0.5,1
+388,2023,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A01,15,15.5,-0.5,1
+389,2024,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A01,16,15,1,1
+390,2025,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,A01,16,16,0,1
+396,2021,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,C01,15,,,1
+397,2022,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,C01,15.5,15,0.5,1
+398,2023,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,C01,15,15.5,-0.5,1
+399,2024,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,C01,16,15,1,1
+400,2025,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,C01,16,16,0,1
+391,2021,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,D01,15,,,1
+392,2022,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,D01,15.5,15,0.5,1
+393,2023,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,D01,15,15.5,-0.5,1
+394,2024,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,D01,16,15,1,1
+395,2025,MDA,7520502,MDA110,Địa kỹ thuật xây dựng,Xây dựng & Công trình,D01,16,16,0,1
+301,2021,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A00,15,,,1
+302,2022,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A00,16,15,1,1
+303,2023,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A00,16,16,0,1
+304,2024,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A00,16.5,16,0.5,0
+305,2025,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A00,17,16.5,0.5,0
+306,2021,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A01,15,,,1
+307,2022,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A01,16,15,1,1
+308,2023,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A01,16,16,0,1
+309,2024,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A01,16.5,16,0.5,0
+310,2025,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,A01,17,16.5,0.5,0
+316,2021,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,C01,15,,,1
+317,2022,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,C01,16,15,1,1
+318,2023,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,C01,16,16,0,1
+319,2024,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,C01,16.5,16,0.5,0
+320,2025,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,C01,17,16.5,0.5,0
+311,2021,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,D01,15,,,1
+312,2022,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,D01,16,15,1,1
+313,2023,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,D01,16,16,0,1
+314,2024,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,D01,16.5,16,0.5,0
+315,2025,MDA,7520503,MDA111,Kỹ thuật trắc địa - bản đồ,Trắc địa - Bản đồ,D01,17,16.5,0.5,0
+481,2021,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A00,15,,,1
+482,2022,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A00,16,15,1,1
+483,2023,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A00,15.5,16,-0.5,1
+484,2024,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A00,16,15.5,0.5,1
+485,2025,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A00,16.5,16,0.5,0
+486,2021,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A01,15,,,1
+487,2022,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A01,16,15,1,1
+488,2023,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A01,15.5,16,-0.5,1
+489,2024,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A01,16,15.5,0.5,1
+490,2025,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,A01,16.5,16,0.5,0
+496,2021,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,C01,15,,,1
+497,2022,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,C01,16,15,1,1
+498,2023,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,C01,15.5,16,-0.5,1
+499,2024,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,C01,16,15.5,0.5,1
+500,2025,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,C01,16.5,16,0.5,0
+491,2021,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,D01,15,,,1
+492,2022,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,D01,16,15,1,1
+493,2023,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,D01,15.5,16,-0.5,1
+494,2024,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,D01,16,15.5,0.5,1
+495,2025,MDA,7520601,MDA102,Kỹ thuật mỏ,Khai thác Mỏ,D01,16.5,16,0.5,0
+461,2021,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A00,16,,,1
+462,2022,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A00,17,16,1,0
+463,2023,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A00,16.5,17,-0.5,0
+464,2024,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A00,17.5,16.5,1,0
+465,2025,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A00,18,17.5,0.5,0
+466,2021,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A01,16,,,1
+467,2022,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A01,17,16,1,0
+468,2023,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A01,16.5,17,-0.5,0
+469,2024,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A01,17.5,16.5,1,0
+470,2025,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,A01,18,17.5,0.5,0
+471,2021,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D01,16,,,1
+472,2022,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D01,17,16,1,0
+473,2023,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D01,16.5,17,-0.5,0
+474,2024,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D01,17.5,16.5,1,0
+475,2025,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D01,18,17.5,0.5,0
+476,2021,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D07,16,,,1
+477,2022,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D07,17,16,1,0
+478,2023,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D07,16.5,17,-0.5,0
+479,2024,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D07,17.5,16.5,1,0
+480,2025,MDA,7520604,MDA108,Kỹ thuật dầu khí,Dầu khí & Địa chất,D07,18,17.5,0.5,0
+321,2021,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A00,16,,,1
+322,2022,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A00,17,16,1,0
+323,2023,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A00,16.5,17,-0.5,0
+324,2024,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A00,17.5,16.5,1,0
+325,2025,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A00,18,17.5,0.5,0
+326,2021,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A01,16,,,1
+327,2022,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A01,17,16,1,0
+328,2023,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A01,16.5,17,-0.5,0
+329,2024,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A01,17.5,16.5,1,0
+330,2025,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,A01,18,17.5,0.5,0
+336,2021,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,C01,16,,,1
+337,2022,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,C01,17,16,1,0
+338,2023,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,C01,16.5,17,-0.5,0
+339,2024,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,C01,17.5,16.5,1,0
+340,2025,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,C01,18,17.5,0.5,0
+331,2021,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,D01,16,,,1
+332,2022,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,D01,17,16,1,0
+333,2023,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,D01,16.5,17,-0.5,0
+334,2024,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,D01,17.5,16.5,1,0
+335,2025,MDA,7580201,MDA115,Kỹ thuật xây dựng,Xây dựng & Công trình,D01,18,17.5,0.5,0
+341,2021,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A00,15.5,,,1
+342,2022,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A00,16.5,15.5,1,0
+343,2023,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A00,16,16.5,-0.5,1
+344,2024,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A00,17,16,1,0
+345,2025,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A00,17.5,17,0.5,0
+346,2021,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A01,15.5,,,1
+347,2022,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A01,16.5,15.5,1,0
+348,2023,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A01,16,16.5,-0.5,1
+349,2024,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A01,17,16,1,0
+350,2025,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,A01,17.5,17,0.5,0
+356,2021,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,C01,15.5,,,1
+357,2022,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,C01,16.5,15.5,1,0
+358,2023,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,C01,16,16.5,-0.5,1
+359,2024,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,C01,17,16,1,0
+360,2025,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,C01,17.5,17,0.5,0
+351,2021,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,D01,15.5,,,1
+352,2022,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,D01,16.5,15.5,1,0
+353,2023,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,D01,16,16.5,-0.5,1
+354,2024,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,D01,17,16,1,0
+355,2025,MDA,7580205,MDA116,Kỹ thuật xây dựng CT giao thông,Xây dựng & Công trình,D01,17.5,17,0.5,0
+361,2021,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A00,15,,,1
+362,2022,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A00,16,15,1,1
+363,2023,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A00,15.5,16,-0.5,1
+364,2024,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A00,16,15.5,0.5,1
+365,2025,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A00,16.5,16,0.5,0
+366,2021,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A01,15,,,1
+367,2022,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A01,16,15,1,1
+368,2023,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A01,15.5,16,-0.5,1
+369,2024,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A01,16,15.5,0.5,1
+370,2025,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,A01,16.5,16,0.5,0
+376,2021,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,C01,15,,,1
+377,2022,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,C01,16,15,1,1
+378,2023,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,C01,15.5,16,-0.5,1
+379,2024,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,C01,16,15.5,0.5,1
+380,2025,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,C01,16.5,16,0.5,0
+371,2021,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,D01,15,,,1
+372,2022,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,D01,16,15,1,1
+373,2023,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,D01,15.5,16,-0.5,1
+374,2024,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,D01,16,15.5,0.5,1
+375,2025,MDA,7580210,MDA117,Kỹ thuật xây dựng công trình ngầm,Xây dựng & Công trình,D01,16.5,16,0.5,0
+261,2021,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,A00,20,,,0
+262,2022,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,A00,23,20,3,0
+263,2023,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,A00,22,23,-1,0
+264,2024,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,A00,23.25,22,1.25,0
+265,2025,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,A00,23.6,23.25,0.35,0
+266,2021,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,C00,20,,,0
+267,2022,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,C00,23,20,3,0
+268,2023,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,C00,22,23,-1,0
+269,2024,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,C00,23.25,22,1.25,0
+270,2025,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,C00,23.6,23.25,0.35,0
+271,2021,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D01,20,,,0
+272,2022,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D01,23,20,3,0
+273,2023,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D01,22,23,-1,0
+274,2024,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D01,23.25,22,1.25,0
+275,2025,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D01,23.6,23.25,0.35,0
+276,2021,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D78,20,,,0
+277,2022,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D78,23,20,3,0
+278,2023,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D78,22,23,-1,0
+279,2024,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D78,23.25,22,1.25,0
+280,2025,MDA,7810101,MDA125,Du lịch,Dịch vụ & Du lịch,D78,23.6,23.25,0.35,0
+281,2021,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A00,16,,,1
+282,2022,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A00,18,16,2,0
+283,2023,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A00,17.5,18,-0.5,0
+284,2024,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A00,19,17.5,1.5,0
+285,2025,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A00,19.5,19,0.5,0
+286,2021,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A01,16,,,1
+287,2022,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A01,18,16,2,0
+288,2023,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A01,17.5,18,-0.5,0
+289,2024,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A01,19,17.5,1.5,0
+290,2025,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,A01,19.5,19,0.5,0
+296,2021,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,C04,16,,,1
+297,2022,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,C04,18,16,2,0
+298,2023,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,C04,17.5,18,-0.5,0
+299,2024,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,C04,19,17.5,1.5,0
+300,2025,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,C04,19.5,19,0.5,0
+291,2021,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,D01,16,,,1
+292,2022,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,D01,18,16,2,0
+293,2023,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,D01,17.5,18,-0.5,0
+294,2024,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,D01,19,17.5,1.5,0
+295,2025,MDA,7850103,MDA112,Quản lý đất đai,Môi trường & Đất đai,D01,19.5,19,0.5,0
